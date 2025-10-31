@@ -1,0 +1,242 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-y: auto;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 341px;
+  margin-top: 90px;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: rgb(98, 98, 98);
+  max-width: 100px;
+}
+
+.title {
+  padding: 0 15px;
+  font-size: 25px;
+  font-weight: bold;
+  color: rgb(246, 145, 162);
+}
+
+.card {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 20px 0;
+  border: 2px solid rgb(195, 193, 193);
+  height: 40px;
+  cursor: pointer;
+  transition: height 0.4s ease, border-color 0.3s ease;
+  position: relative;
+  background: white;
+}
+
+.card.active {
+  height: 170px;
+  border-color: rgb(246, 145, 162);
+  background-color: rgba(255, 228, 232, 0.3);
+}
+
+.card-box {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.card-left {
+  display: flex;
+  align-items: center;
+}
+
+.check {
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid pink;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+}
+
+.info {
+  margin-left: 10px;
+}
+
+.info-top {
+  display: flex;
+  align-items: center;
+}
+
+.unit {
+  font-weight: bold;
+}
+
+.badge {
+  margin-left: 10px;
+  background-color: rgb(246, 145, 162);
+  color: white;
+  padding: 1px 5px;
+  border-radius: 2px;
+}
+
+.desc {
+  font-size: 14px;
+  padding-top: 1px;
+}
+
+.price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.price-main {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.price-old {
+  font-size: 14px;
+  color: rgb(179, 168, 168);
+  text-decoration: line-through;
+}
+
+.hidden {
+  display: none;
+}
+
+.card.active .hidden {
+  display: block;
+}
+
+.select-box {
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px;
+  margin-top: 10px;
+  padding-top: 15px;
+}
+
+.select-label {
+  display: flex;
+  justify-content: start;
+  padding-left: 50px;
+  padding-bottom: 10px;
+}
+
+.label-space {
+  padding-left: 50px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+  padding-bottom: 10px;
+}
+
+.row select {
+  width: 70px;
+  border-radius: 2px;
+  padding: 5px 0;
+  margin-left: 10px;
+}
+
+.tag {
+  position: absolute;
+  top: -10px;
+  right: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.tri-left {
+  width: 0;
+  height: 0;
+  border-top: 5px solid white;
+  border-right: 5px solid rgb(157, 79, 92);
+  border-bottom: 5px solid rgb(157, 79, 92);
+  border-left: 5px solid white;
+  align-self: flex-start;
+}
+
+.tri-right {
+  width: 0;
+  height: 0;
+  border-top: 5px solid white;
+  border-right: 5px solid white;
+  border-bottom: 5px solid rgb(136, 48, 62);
+  border-left: 5px solid rgb(136, 48, 62);
+  align-self: flex-start;
+}
+
+.tag-text {
+  color: white;
+  background-color: rgb(246, 145, 162);
+  padding: 5px 7px;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 1px 20px;
+}
+
+.free {
+  color: rgb(246, 145, 162);
+}
+
+.add {
+  width: 100%;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.add-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(246, 145, 162);
+  padding: 15px 0;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.plus {
+  font-size: 24px;
+  font-weight: bold;
+  padding-right: 7px;
+}
+
+.powered {
+  margin-top: 5px;
+  text-align: right;
+  color: gray;
+}
